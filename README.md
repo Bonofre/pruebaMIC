@@ -43,6 +43,3 @@ python3 -m http.server 8000
 - Vocabulario médico personalizado para mejorar el reconocimiento de términos técnicos.
 - Plantillas por tipo de muestra.
 - Integración directa con el sistema de Anatomía Patológica.
-
----
-Desarrollado por **Brayan Onofre Calle** · [Portafolio](https://bonofreproyectos.cl)
